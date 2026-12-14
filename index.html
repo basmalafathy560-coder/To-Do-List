@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>To Do List</h1>
+
+    <div class="container">
+
+        <div class="add">
+            <input type="text" id="taskInput" placeholder="Enter Your Task">
+            <button id="addBtn">+</button>
+        </div>
+
+        <div class="tasks-box" id="tasksBox">
+            <p>No Tasks To Show</p>
+        </div>
+
+        <div class="buttons">
+            <button class="finish" id="finishAll">Finish</button>
+            <button class="delete" id="deleteAll">Delete</button>
+        </div>
+
+        <div class="counters">
+            <h5>Tasks <span class="task" id="taskCount">0</span></h5>
+            <h5>Completed <span class="completed" id="completedCount">0</span></h5>
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+
